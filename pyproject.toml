@@ -1,0 +1,17 @@
+[project]
+name = "paperswithcode-backup"
+version = "0.0.1"
+description = "A backup of Papers with Code"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = []
+
+[dependency-groups]
+dev = [
+    "mypy>=1.17.1",
+    "ruff>=0.12.8",
+]
+
+[tool.ruff]
+line-length = 119
+target-version = "py312"
